@@ -452,3 +452,42 @@ footer p {
         bottom: 12px;
     }
 }
+/* CAMBIO DEFINITIVO A ROJO LA GANGA */
+
+:root {
+    --gold: #e50914;
+}
+
+.price {
+    color: #e50914;
+}
+
+.empty-catalog {
+    border-color: #e50914;
+}
+
+.empty-catalog h3,
+.empty-catalog span {
+    color: #e50914;
+}
+
+.hero::before {
+    background-image:
+        radial-gradient(circle, #ffffff 1px, transparent 2px),
+        radial-gradient(circle, #e50914 1.5px, transparent 3px),
+        radial-gradient(circle, #ffffff 1px, transparent 2px),
+        radial-gradient(circle, #b00000 2px, transparent 3px);
+}
+
+.hero-image {
+    background:
+        radial-gradient(ellipse at 50% 50%, rgba(229,9,20,.25), transparent 45%),
+        radial-gradient(circle at 80% 20%, rgba(176,0,0,.20), transparent 30%),
+        #090909;
+}
+
+.about {
+    background:
+        radial-gradient(ellipse at top, rgba(229,9,20,.18), transparent 65%),
+        #111;
+}
